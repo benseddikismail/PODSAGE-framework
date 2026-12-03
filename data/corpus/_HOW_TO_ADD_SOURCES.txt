@@ -1,0 +1,10 @@
+Drop curated .md or .txt files in this folder; they are ingested at startup as the highest-trust source tier.
+Files starting with "_" are ignored.
+
+Format (Markdown):
+  # Title of the source
+  source: https://link-to-the-original (optional, used for citations)
+
+  Plain paragraphs of text...
+
+You can also POST /api/sources {"title": ..., "text": ..., "url": ...} while the server is running.

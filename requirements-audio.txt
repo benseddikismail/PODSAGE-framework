@@ -1,0 +1,6 @@
+# Voices and audio production. Without these PODSAGE falls back to macOS `say`, or to a transcript.
+kokoro>=0.9.4            # Kokoro-82M (Apache-2.0); downloads ~330 MB of weights on first use
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+imageio-ffmpeg>=0.5      # bundled ffmpeg binary, so no system install is needed
+# Optional, for word-error-rate in the evaluation:
+# mlx-whisper

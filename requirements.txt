@@ -1,0 +1,10 @@
+# Core (FastAPI service, LangGraph orchestration, storage)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+pydantic>=2.6
+langgraph>=0.2
+networkx>=3.2
+numpy>=1.26
+soundfile>=0.12
+pytest>=8

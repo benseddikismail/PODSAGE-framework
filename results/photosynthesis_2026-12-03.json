@@ -1,0 +1,970 @@
+{
+  "topic": "photosynthesis",
+  "profile": "fast",
+  "created_at": 1796334424.915029,
+  "duration_s": 600.4,
+  "llm_backend": "ollama",
+  "evidence": {
+    "metrics": {
+      "claim_source_support": 1.0,
+      "citation_correctness": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "evidence_coverage": 0.5,
+      "source_quality": 0.75,
+      "n_claims": 7,
+      "n_sources": 2,
+      "unresolved_contradictions": 0,
+      "adversarial_removed": 0
+    },
+    "claims": [
+      {
+        "id": 1,
+        "text": "Photosynthesis converts light energy into chemical energy to fuel an organism's metabolism.",
+        "passage_ids": [
+          3,
+          4
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 4,
+        "citation_correct": true,
+        "verified": true,
+        "status": "contested",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 3,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 2,
+        "text": "Oxygenic photosynthesis releases oxygen as a byproduct of water splitting.",
+        "passage_ids": [
+          1,
+          4
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 4,
+        "citation_correct": true,
+        "verified": true,
+        "status": "verified",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 1,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 3,
+        "text": "Photoheterotrophs use organic compounds instead of carbon dioxide for photosynthesis.",
+        "passage_ids": [
+          1
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 1,
+        "citation_correct": true,
+        "verified": true,
+        "status": "verified",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 1,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 4,
+        "text": "Carbon dioxide is converted into sugars through a process called carbon fixation.",
+        "passage_ids": [
+          3
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 3,
+        "citation_correct": true,
+        "verified": true,
+        "status": "verified",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 3,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 5,
+        "text": "Photosynthesis is the reduction of carbon dioxide to carbohydrates, opposite cellular respiration.",
+        "passage_ids": [
+          3
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 3,
+        "citation_correct": true,
+        "verified": true,
+        "status": "verified",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 3,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 6,
+        "text": "Photosynthesis stores energy in intracellular organic compounds, typically carbohydrates.",
+        "passage_ids": [
+          4
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 4,
+        "citation_correct": true,
+        "verified": true,
+        "status": "verified",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 4,
+          "tier": 0.75
+        }
+      },
+      {
+        "id": 7,
+        "text": "Photosynthesis plays a critical role in maintaining the oxygen content of Earth's atmosphere.",
+        "passage_ids": [
+          4
+        ],
+        "cited_support": 1.0,
+        "best_support": 1.0,
+        "best_passage": 4,
+        "citation_correct": true,
+        "verified": true,
+        "status": "contested",
+        "citation": {
+          "title": "Photosynthesis",
+          "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+          "passage": 4,
+          "tier": 0.75
+        }
+      }
+    ],
+    "rejected_claims": [],
+    "sources": [
+      "Artificial photosynthesis",
+      "Photosynthesis"
+    ]
+  },
+  "profiles": {
+    "young_novice": {
+      "status": "complete",
+      "reading_grade_target": 4,
+      "story_fk_grade": 5.11,
+      "avg_word_len": 4.42,
+      "polysyllable_ratio": 0.107,
+      "words": 262,
+      "explanation_depth": "intro",
+      "narrative_form": "everyday_analogy",
+      "strategy": "analogy_bridge",
+      "analogy_domain": "soccer",
+      "analogy_uses_interest": true,
+      "speaking_rate": 0.952,
+      "pause_scale": 1.64,
+      "segment_max_turns": 8,
+      "script_turns": 15,
+      "assessment_types": [
+        "misconception_probe",
+        "comprehension",
+        "comprehension",
+        "self_explanation",
+        "transfer"
+      ],
+      "assessment_mean_stem_words": 19.6,
+      "claim_ids_used": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "core_claim_coverage": 1.0,
+      "story_audit": {
+        "sentences": 23,
+        "factual_sentences": 10,
+        "unsupported_sentences": [],
+        "unattested_terms": [
+          "breathable",
+          "disappear",
+          "important",
+          "ingredient",
+          "solar-power",
+          "therefore"
+        ],
+        "unsupported_rate": 0.0,
+        "seductive_detail_candidates": [
+          "We know this works because if you watch a plant in the dark, it slows down its building, but in the sun, it grows strong."
+        ],
+        "seductive_detail_rate": 0.043,
+        "claim_coverage": 0.571,
+        "readability": {
+          "fk_grade": 5.11,
+          "flesch_ease": 78.7,
+          "words": 262,
+          "sentences": 23,
+          "avg_sentence_len": 11.39,
+          "avg_word_len": 4.42,
+          "polysyllable_ratio": 0.107
+        },
+        "readability_fit": 0.815,
+        "length_fit": 0.787
+      },
+      "metrics": {
+        "latency_s": 134.73,
+        "llm_calls": 26,
+        "output_tokens": 5794,
+        "fallbacks": 0,
+        "story_regenerations": 0,
+        "council_disagreement": 0.424,
+        "judge_disagreement": 0.1,
+        "human_review_escalations": 0
+      },
+      "podcast": {
+        "speaking_rate_wpm": {
+          "host": {
+            "mean": 152.0,
+            "std": 7.5
+          },
+          "guest": {
+            "mean": 149.9,
+            "std": 35.1
+          }
+        },
+        "speaking_rate_variance": 644.1,
+        "turn_gap_ms_median": 300.0,
+        "overlapping_turns": 1,
+        "listener_reactions": 3,
+        "think_pauses": 1,
+        "speech_seconds": 158.5,
+        "speech_share": 0.876,
+        "turns": 15,
+        "mastering": {
+          "integrated_lufs": -16.5,
+          "true_peak_dbtp": -2.1,
+          "loudness_range_lu": 3.0,
+          "speaker_gain_db": {
+            "host": 10.9,
+            "guest": 9.7
+          }
+        },
+        "wer": null,
+        "note": "install mlx-whisper to compute WER"
+      },
+      "session_id": "s_f6325c405f",
+      "learner": "age 10, reading grade 4; no prior evidence about this topic (treat as novice until prequestions say otherwise); interests: soccer, animals; confidence calibration: unknown; engagement 0.70; wants gentle challenge, ~10 min"
+    },
+    "teen_misconception": {
+      "status": "complete",
+      "reading_grade_target": 9,
+      "story_fk_grade": 9.75,
+      "avg_word_len": 5.36,
+      "polysyllable_ratio": 0.188,
+      "words": 335,
+      "explanation_depth": "intermediate",
+      "narrative_form": "character_adventure",
+      "strategy": "prediction_then_reveal",
+      "analogy_domain": "video_game",
+      "analogy_uses_interest": true,
+      "speaking_rate": 0.976,
+      "pause_scale": 1.52,
+      "segment_max_turns": 8,
+      "script_turns": 14,
+      "assessment_types": [
+        "comprehension",
+        "comprehension",
+        "self_explanation",
+        "transfer"
+      ],
+      "assessment_mean_stem_words": 20,
+      "claim_ids_used": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "core_claim_coverage": 1.0,
+      "story_audit": {
+        "sentences": 25,
+        "factual_sentences": 16,
+        "unsupported_sentences": [
+          "Some massive, bright-green organisms used water as their primary input.",
+          "It was like an energy source giving you bonus XP while providing a critical atmospheric buff.",
+          "These specialized organisms are called photoheterotrophs.",
+          "The answer became clear: the energy conversion cycle needed different inputs.",
+          "Therefore, understanding both oxygenic and photoheterotrophic types was vital for long-term survival, ensuring diverse energy management options.",
+          "Ultimately, photosynthesis is the fundamental process where light energy is trapped and stored as usable chemical energy in the forms that fuel life."
+        ],
+        "unattested_terms": [
+          "atmospheric",
+          "deep-purple",
+          "different",
+          "environment",
+          "fundamental",
+          "internal",
+          "leftover",
+          "lifeform",
+          "management",
+          "metabolic"
+        ],
+        "unsupported_rate": 0.375,
+        "seductive_detail_candidates": [
+          "The bio-ship Vitae floated near Xylos Prime, a world glowing with strange, luminous flora.",
+          "We know this because we can observe these different metabolic pathways in controlled environments.",
+          "If the ship relied solely on the green flora, it would risk running out of 'Game Power Source' energy quickly."
+        ],
+        "seductive_detail_rate": 0.12,
+        "claim_coverage": 0.714,
+        "readability": {
+          "fk_grade": 9.75,
+          "flesch_ease": 49.0,
+          "words": 335,
+          "sentences": 25,
+          "avg_sentence_len": 13.4,
+          "avg_word_len": 5.36,
+          "polysyllable_ratio": 0.188
+        },
+        "readability_fit": 0.875,
+        "length_fit": 0.883
+      },
+      "metrics": {
+        "latency_s": 135.59,
+        "llm_calls": 26,
+        "output_tokens": 6110,
+        "fallbacks": 0,
+        "story_regenerations": 0,
+        "council_disagreement": 0.238,
+        "judge_disagreement": 0.2,
+        "human_review_escalations": 0
+      },
+      "podcast": {
+        "speaking_rate_wpm": {
+          "host": {
+            "mean": 130.5,
+            "std": 19.8
+          },
+          "guest": {
+            "mean": 135.3,
+            "std": 21.1
+          }
+        },
+        "speaking_rate_variance": 418.6,
+        "turn_gap_ms_median": 240.0,
+        "overlapping_turns": 2,
+        "listener_reactions": 3,
+        "think_pauses": 1,
+        "speech_seconds": 184.8,
+        "speech_share": 0.895,
+        "turns": 14,
+        "mastering": {
+          "integrated_lufs": -16.6,
+          "true_peak_dbtp": -1.3,
+          "loudness_range_lu": 2.7,
+          "speaker_gain_db": {
+            "host": 11.1,
+            "guest": 9.9
+          }
+        },
+        "wer": null,
+        "note": "install mlx-whisper to compute WER"
+      },
+      "session_id": "s_cbfe8466fa",
+      "learner": "age 15, reading grade 9; prior mastery of this topic 0.35 (3 observations); known misconceptions: Photosynthesis only happens in plants.; interests: video games; confidence calibration: unknown; engagement 0.70; wants balanced challenge, ~10 min"
+    },
+    "adult_expert": {
+      "status": "complete",
+      "reading_grade_target": 14,
+      "story_fk_grade": 13.74,
+      "avg_word_len": 6.02,
+      "polysyllable_ratio": 0.3,
+      "words": 350,
+      "explanation_depth": "advanced",
+      "narrative_form": "direct_explanation",
+      "strategy": "analogy_bridge",
+      "analogy_domain": "chemical_engineering",
+      "analogy_uses_interest": true,
+      "speaking_rate": 1.056,
+      "pause_scale": 1.12,
+      "segment_max_turns": 8,
+      "script_turns": 20,
+      "assessment_types": [
+        "misconception_probe",
+        "comprehension",
+        "comprehension",
+        "self_explanation",
+        "transfer"
+      ],
+      "assessment_mean_stem_words": 22.6,
+      "claim_ids_used": [
+        1,
+        4,
+        5,
+        6,
+        2,
+        3,
+        7
+      ],
+      "core_claim_coverage": 1.0,
+      "story_audit": {
+        "sentences": 25,
+        "factual_sentences": 20,
+        "unsupported_sentences": [
+          "Imagine a highly sophisticated, self-sustaining chemical synthesis plant.",
+          "Therefore, photosynthesis is fundamentally a controlled energy transduction mechanism, much like an industrial reactor operating under specific inputs.",
+          "Since it builds complex molecules from simple inorganic sources, photosynthesis is essentially the reduction of carbon dioxide, which stands in direct opposition to cellular respiration.",
+          "This mechanism stores usable energy within the organism's internal compounds.",
+          "This water-splitting reaction specifically results in the release of oxygen as a significant byproduct.",
+          "In contrast, some systems use different substrates for this energy conversion."
+        ],
+        "unattested_terms": [
+          "atmospheric",
+          "characteriz",
+          "chemistry",
+          "consider",
+          "converter",
+          "diatomic",
+          "difference",
+          "different",
+          "energy-rich",
+          "engineer"
+        ],
+        "unsupported_rate": 0.65,
+        "seductive_detail_candidates": [
+          "Therefore, the difference is not merely in the final product, but in the pathway's stoichiometry."
+        ],
+        "seductive_detail_rate": 0.04,
+        "claim_coverage": 1.0,
+        "readability": {
+          "fk_grade": 13.74,
+          "flesch_ease": 21.5,
+          "words": 350,
+          "sentences": 25,
+          "avg_sentence_len": 14.0,
+          "avg_word_len": 6.02,
+          "polysyllable_ratio": 0.3
+        },
+        "readability_fit": 0.79,
+        "length_fit": 0.884
+      },
+      "metrics": {
+        "latency_s": 143.86,
+        "llm_calls": 26,
+        "output_tokens": 6471,
+        "fallbacks": 0,
+        "story_regenerations": 0,
+        "council_disagreement": 0.324,
+        "judge_disagreement": 0.2,
+        "human_review_escalations": 0
+      },
+      "podcast": {
+        "speaking_rate_wpm": {
+          "host": {
+            "mean": 157.4,
+            "std": 11.9
+          },
+          "guest": {
+            "mean": 162.8,
+            "std": 22.4
+          }
+        },
+        "speaking_rate_variance": 321.7,
+        "turn_gap_ms_median": 300.0,
+        "overlapping_turns": 3,
+        "listener_reactions": 2,
+        "think_pauses": 1,
+        "speech_seconds": 164.9,
+        "speech_share": 0.879,
+        "turns": 20,
+        "mastering": {
+          "integrated_lufs": -16.5,
+          "true_peak_dbtp": -1.9,
+          "loudness_range_lu": 2.5,
+          "speaker_gain_db": {
+            "host": 11.1,
+            "guest": 10.0
+          }
+        },
+        "wer": null,
+        "note": "install mlx-whisper to compute WER"
+      },
+      "session_id": "s_720d13b2c6",
+      "learner": "age 35, reading grade 14; prior mastery of this topic 0.85 (3 observations); interests: engineering; confidence calibration: unknown; engagement 0.70; wants stretch challenge, ~20 min"
+    },
+    "accessibility": {
+      "status": "complete",
+      "reading_grade_target": 7,
+      "story_fk_grade": 6.09,
+      "avg_word_len": 4.91,
+      "polysyllable_ratio": 0.129,
+      "words": 217,
+      "explanation_depth": "intro",
+      "narrative_form": "everyday_analogy",
+      "strategy": "analogy_bridge",
+      "analogy_domain": "music",
+      "analogy_uses_interest": true,
+      "speaking_rate": 0.838,
+      "pause_scale": 1.94,
+      "segment_max_turns": 8,
+      "script_turns": 17,
+      "assessment_types": [
+        "misconception_probe",
+        "comprehension",
+        "comprehension",
+        "self_explanation",
+        "transfer"
+      ],
+      "assessment_mean_stem_words": 16.2,
+      "claim_ids_used": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "core_claim_coverage": 1.0,
+      "story_audit": {
+        "sentences": 23,
+        "factual_sentences": 13,
+        "unsupported_sentences": [
+          "Think of the sunlight as the main power source for the band's instruments."
+        ],
+        "unattested_terms": [
+          "important",
+          "ingredient",
+          "instrument",
+          "leftover",
+          "therefore",
+          "together"
+        ],
+        "unsupported_rate": 0.077,
+        "seductive_detail_candidates": [],
+        "seductive_detail_rate": 0.0,
+        "claim_coverage": 0.714,
+        "readability": {
+          "fk_grade": 6.09,
+          "flesch_ease": 68.2,
+          "words": 217,
+          "sentences": 23,
+          "avg_sentence_len": 9.43,
+          "avg_word_len": 4.91,
+          "polysyllable_ratio": 0.129
+        },
+        "readability_fit": 0.848,
+        "length_fit": 0.926
+      },
+      "metrics": {
+        "latency_s": 120.91,
+        "llm_calls": 26,
+        "output_tokens": 5720,
+        "fallbacks": 0,
+        "story_regenerations": 0,
+        "council_disagreement": 0.369,
+        "judge_disagreement": 0.2,
+        "human_review_escalations": 0
+      },
+      "podcast": {
+        "speaking_rate_wpm": {
+          "host": {
+            "mean": 126.3,
+            "std": 14.8
+          },
+          "guest": {
+            "mean": 136.4,
+            "std": 30.2
+          }
+        },
+        "speaking_rate_variance": 565.5,
+        "turn_gap_ms_median": 300.0,
+        "overlapping_turns": 1,
+        "listener_reactions": 2,
+        "think_pauses": 1,
+        "speech_seconds": 154.0,
+        "speech_share": 0.866,
+        "turns": 17,
+        "mastering": {
+          "integrated_lufs": -16.5,
+          "true_peak_dbtp": -2.3,
+          "loudness_range_lu": 2.8,
+          "speaker_gain_db": {
+            "host": 10.9,
+            "guest": 9.9
+          }
+        },
+        "wer": null,
+        "note": "install mlx-whisper to compute WER"
+      },
+      "session_id": "s_a67c5d418c",
+      "learner": "age 20, reading grade 7; no prior evidence about this topic (treat as novice until prequestions say otherwise); interests: music; confidence calibration: unknown; engagement 0.70; wants balanced challenge, ~5 min; accessibility needs: slower_speech, transcript, dyslexia_friendly"
+    }
+  },
+  "stories": {
+    "young_novice": "The Sunny Squad soccer team needed lots of energy to run and score. Their coach always said, 'You need fuel!' Plants have a secret way to make their own fuel. Think of them as tiny, solar-powered energy drink factories.\n\nJust like a soccer player needs a ball to keep going, plants need ingredients. They take in water and a gas from the air called carbon dioxide. This is like mixing the ingredients for a giant energy drink.\n\nSunlight is the power source for this factory. Photosynthesis is the big word for this whole process. It takes light energy and turns it into stored food energy, which is a type of chemical energy that fuels the plant's life.\n\nBut wait! If the sun goes out during the game? If the power source disappears, the whole factory stops making energy. This shows how important the sun is for the plant's fuel production.\n\nThe plant also does something amazing with the water it drinks. When the water splits up, it releases oxygen. Oxygen is that fresh, breathable gas we need to breathe! This is a big output of the process.\n\nThe plant uses the sunlight and carbon dioxide to build sugars. Sugars are the plant's fuel! Therefore, the plant uses air and sun to build its own food.\n\nWe know this works because if you watch a plant in the dark, it slows down its building, but in the sun, it grows strong. Plants are truly amazing energy factories.\n\nPhotosynthesis lets plants make food using sunlight, water, and air, giving us the air we breathe.",
+    "teen_misconception": "The bio-ship Vitae floated near Xylos Prime, a world glowing with strange, luminous flora. Captain Rix needed energy for the life support systems. Photosynthesis, the process of converting light energy into chemical energy, was their only power source. The plants here were like massive, living battery chargers, storing energy in their internal sugars.\n\nRix's engineer, Zylia, scanned the native lifeforms. Some massive, bright-green organisms used water as their primary input. These were performing oxygenic photosynthesis, which means they split water molecules and release oxygen as a leftover product. It was like an energy source giving you bonus XP while providing a critical atmospheric buff.\n\nHowever, Zylia noticed a strange, deep-purple fungus clinging to the rocks. It didn't seem to need water or sunlight in the same way. This fungus was using organic compounds instead of carbon dioxide for its fuel. These specialized organisms are called photoheterotrophs.\n\nRix paused, looking at the ship's dwindling power gauge. He knew the game world relied on this energy cycle. So, he asked the crew: What happens when the energy source runs out?\n\nThe crew debated the fate of their power cores. The answer became clear: the energy conversion cycle needed different inputs. Plants used carbon dioxide, which they turned into sugars through carbon fixation, a process where they build sugar from the gas. This is how light energy becomes stored chemical energy.\n\nThe purple fungus showed that not all energy creation requires splitting water; some use pre-made organic fuel. This proved that photosynthesis wasn't just a green plant thing; other life forms utilized it too. We know this because we can observe these different metabolic pathways in controlled environments.\n\nIf the ship relied solely on the green flora, it would risk running out of 'Game Power Source' energy quickly. Therefore, understanding both oxygenic and photoheterotrophic types was vital for long-term survival, ensuring diverse energy management options.\n\nUltimately, photosynthesis is the fundamental process where light energy is trapped and stored as usable chemical energy in the forms that fuel life.",
+    "adult_expert": "Imagine a highly sophisticated, self-sustaining chemical synthesis plant. This plant, which we call photosynthesis, functions as a biological energy converter. It takes diffuse light energy and transforms it into stored chemical energy to power an organism's life processes. Therefore, photosynthesis is fundamentally a controlled energy transduction mechanism, much like an industrial reactor operating under specific inputs.\n\nThe core function involves taking carbon dioxide and converting it into energy-rich carbohydrates. This process is known as carbon fixation. Since it builds complex molecules from simple inorganic sources, photosynthesis is essentially the reduction of carbon dioxide, which stands in direct opposition to cellular respiration. This mechanism stores usable energy within the organism's internal compounds.\n\nWe see two major operational modes in this biological reactor system. Oxygenic photosynthesis, found in plants, utilizes water as its electron donor. This water-splitting reaction specifically results in the release of oxygen as a significant byproduct. In contrast, some systems use different substrates for this energy conversion.\n\nHere is where the engineering analogy deepens. Photoheterotrophs, which operate differently from plants, bypass carbon fixation. Instead, they draw energy by using pre-existing organic compounds as their input source. We must consider the role of the initial electron donor: water versus a compound like sulfide. How does the electron donor choice (water vs. sulfide) change the reactor's output?\n\nThe answer lies in the required redox chemistry. Because oxygenic systems split water, they produce diatomic oxygen; this process is crucial because it is responsible for maintaining the oxygen concentration in Earth's atmosphere. The observation that aquatic life flourished as atmospheric oxygen levels rose confirms this critical role [evidence note].\n\nTherefore, the difference is not merely in the final product, but in the pathway's stoichiometry. Oxygenic systems are characterized by the necessity of splitting water to supply the electrons for carbon reduction. Anoxygenic systems, using compounds like sulfide, do not require this specific water-splitting step.\n\nIn summary, while all photosynthetic systems convert light to chemical energy, the choice of electron donor dictates the reactor's byproducts and operational requirements. Photosynthesis is not just about making food; it is a complex, highly regulated energy conversion system.",
+    "accessibility": "Imagine a tiny plant band needing energy for its big outdoor concert. This plant band has a secret power station. This station is where photosynthesis happens. Photosynthesis is simply how plants make their own food. This process turns light energy into stored chemical energy.\n\nThe band needs ingredients for its music. They take in water from the ground. They also pull in a gas from the air called carbon dioxide. The plant doesn't just use sunshine; it needs these ingredients too.\n\nThink of the sunlight as the main power source for the band's instruments. The plant mixes the sunlight, the water, and the carbon dioxide together. So, it starts its special chemical reaction.\n\nHow does the plant 'play' its energy song?\n\nThe plant fixes the carbon dioxide into sugars. Sugars are the plant's food and stored energy. Because the plant uses water, it also releases something back into the air. This leftover note is oxygen.\n\nWe know this oxygen is important because plants are critical for keeping our Earth's air fresh. Therefore, photosynthesis helps keep our atmosphere healthy.\n\nSo, the plant band creates food (sugars) and music leftovers (oxygen). It takes sunlight, water, and carbon dioxide as inputs. It makes sugar and oxygen as its outputs.\n\nPhotosynthesis is the amazing way plants turn light into life's fuel."
+  },
+  "adaptation": {
+    "fk_grade_tracks_reading_level_spearman": 1.0,
+    "novice_slower_than_expert": true,
+    "accessibility_slowest_rate": true,
+    "depth_by_profile": {
+      "young_novice": "intro",
+      "teen_misconception": "intermediate",
+      "adult_expert": "advanced",
+      "accessibility": "intro"
+    },
+    "analogy_matches_interests_rate": 1.0,
+    "factual_stability": {
+      "core_claim_coverage_mean": 1.0,
+      "claim_set_jaccard_mean": 0.825,
+      "unsupported_rate_mean": 0.276
+    }
+  },
+  "rubric": {
+    "young_novice": {
+      "judges": {
+        "judge_rigor": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 3,
+          "factuality": 4,
+          "likeability": 5,
+          "believability": 4,
+          "causal_clarity": 3,
+          "misconception_correction": 2,
+          "epistemic_vigilance": 1,
+          "self_explanation_opportunities": 3,
+          "learner_model_fit": 5,
+          "podcast_renderability": 5,
+          "confidence": 0.9
+        },
+        "judge_learner": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 3,
+          "factuality": 4,
+          "likeability": 5,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 2,
+          "epistemic_vigilance": 1,
+          "self_explanation_opportunities": 3,
+          "learner_model_fit": 5,
+          "podcast_renderability": 4,
+          "confidence": 0.9
+        }
+      },
+      "dims": {
+        "readability": 4,
+        "relevance": 5,
+        "redundancy": 3,
+        "cohesiveness": 4,
+        "completeness": 3,
+        "factuality": 4,
+        "likeability": 5,
+        "believability": 4,
+        "causal_clarity": 3.5,
+        "misconception_correction": 2,
+        "epistemic_vigilance": 1,
+        "self_explanation_opportunities": 3,
+        "learner_model_fit": 5,
+        "podcast_renderability": 4.5
+      },
+      "disagreement": {
+        "readability": 0.0,
+        "relevance": 0.0,
+        "redundancy": 0.0,
+        "cohesiveness": 0.0,
+        "completeness": 0.0,
+        "factuality": 0.0,
+        "likeability": 0.0,
+        "believability": 0.0,
+        "causal_clarity": 0.5,
+        "misconception_correction": 0.0,
+        "epistemic_vigilance": 0.0,
+        "self_explanation_opportunities": 0.0,
+        "learner_model_fit": 0.0,
+        "podcast_renderability": 0.5
+      },
+      "mean_disagreement": 0.071,
+      "needs_human_review": false
+    },
+    "teen_misconception": {
+      "judges": {
+        "judge_rigor": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 4,
+          "factuality": 5,
+          "likeability": 4,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 5,
+          "epistemic_vigilance": 3,
+          "self_explanation_opportunities": 3,
+          "learner_model_fit": 5,
+          "podcast_renderability": 4,
+          "confidence": 0.9
+        },
+        "judge_learner": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 4,
+          "factuality": 5,
+          "likeability": 4,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 5,
+          "epistemic_vigilance": 3,
+          "self_explanation_opportunities": 4,
+          "learner_model_fit": 5,
+          "podcast_renderability": 4,
+          "confidence": 0.9
+        }
+      },
+      "dims": {
+        "readability": 4,
+        "relevance": 5,
+        "redundancy": 3,
+        "cohesiveness": 4,
+        "completeness": 4,
+        "factuality": 5,
+        "likeability": 4,
+        "believability": 4,
+        "causal_clarity": 4,
+        "misconception_correction": 5,
+        "epistemic_vigilance": 3,
+        "self_explanation_opportunities": 3.5,
+        "learner_model_fit": 5,
+        "podcast_renderability": 4
+      },
+      "disagreement": {
+        "readability": 0.0,
+        "relevance": 0.0,
+        "redundancy": 0.0,
+        "cohesiveness": 0.0,
+        "completeness": 0.0,
+        "factuality": 0.0,
+        "likeability": 0.0,
+        "believability": 0.0,
+        "causal_clarity": 0.0,
+        "misconception_correction": 0.0,
+        "epistemic_vigilance": 0.0,
+        "self_explanation_opportunities": 0.5,
+        "learner_model_fit": 0.0,
+        "podcast_renderability": 0.0
+      },
+      "mean_disagreement": 0.036,
+      "needs_human_review": false
+    },
+    "adult_expert": {
+      "judges": {
+        "judge_rigor": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 4,
+          "factuality": 5,
+          "likeability": 4,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 3,
+          "epistemic_vigilance": 3,
+          "self_explanation_opportunities": 4,
+          "learner_model_fit": 5,
+          "podcast_renderability": 4,
+          "confidence": 0.9
+        },
+        "judge_learner": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 5,
+          "completeness": 4,
+          "factuality": 5,
+          "likeability": 4,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 3,
+          "epistemic_vigilance": 3,
+          "self_explanation_opportunities": 4,
+          "learner_model_fit": 5,
+          "podcast_renderability": 4,
+          "confidence": 0.9
+        }
+      },
+      "dims": {
+        "readability": 4,
+        "relevance": 5,
+        "redundancy": 3,
+        "cohesiveness": 4.5,
+        "completeness": 4,
+        "factuality": 5,
+        "likeability": 4,
+        "believability": 4,
+        "causal_clarity": 4,
+        "misconception_correction": 3,
+        "epistemic_vigilance": 3,
+        "self_explanation_opportunities": 4,
+        "learner_model_fit": 5,
+        "podcast_renderability": 4
+      },
+      "disagreement": {
+        "readability": 0.0,
+        "relevance": 0.0,
+        "redundancy": 0.0,
+        "cohesiveness": 0.5,
+        "completeness": 0.0,
+        "factuality": 0.0,
+        "likeability": 0.0,
+        "believability": 0.0,
+        "causal_clarity": 0.0,
+        "misconception_correction": 0.0,
+        "epistemic_vigilance": 0.0,
+        "self_explanation_opportunities": 0.0,
+        "learner_model_fit": 0.0,
+        "podcast_renderability": 0.0
+      },
+      "mean_disagreement": 0.036,
+      "needs_human_review": false
+    },
+    "accessibility": {
+      "judges": {
+        "judge_rigor": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 3,
+          "factuality": 4,
+          "likeability": 5,
+          "believability": 4,
+          "causal_clarity": 3,
+          "misconception_correction": 1,
+          "epistemic_vigilance": 1,
+          "self_explanation_opportunities": 3,
+          "learner_model_fit": 4,
+          "podcast_renderability": 5,
+          "confidence": 0.9
+        },
+        "judge_learner": {
+          "readability": 4,
+          "relevance": 5,
+          "redundancy": 3,
+          "cohesiveness": 4,
+          "completeness": 3,
+          "factuality": 5,
+          "likeability": 5,
+          "believability": 4,
+          "causal_clarity": 4,
+          "misconception_correction": 2,
+          "epistemic_vigilance": 1,
+          "self_explanation_opportunities": 3,
+          "learner_model_fit": 5,
+          "podcast_renderability": 5,
+          "confidence": 0.9
+        }
+      },
+      "dims": {
+        "readability": 4,
+        "relevance": 5,
+        "redundancy": 3,
+        "cohesiveness": 4,
+        "completeness": 3,
+        "factuality": 4.5,
+        "likeability": 5,
+        "believability": 4,
+        "causal_clarity": 3.5,
+        "misconception_correction": 1.5,
+        "epistemic_vigilance": 1,
+        "self_explanation_opportunities": 3,
+        "learner_model_fit": 4.5,
+        "podcast_renderability": 5
+      },
+      "disagreement": {
+        "readability": 0.0,
+        "relevance": 0.0,
+        "redundancy": 0.0,
+        "cohesiveness": 0.0,
+        "completeness": 0.0,
+        "factuality": 0.5,
+        "likeability": 0.0,
+        "believability": 0.0,
+        "causal_clarity": 0.5,
+        "misconception_correction": 0.5,
+        "epistemic_vigilance": 0.0,
+        "self_explanation_opportunities": 0.0,
+        "learner_model_fit": 0.5,
+        "podcast_renderability": 0.0
+      },
+      "mean_disagreement": 0.143,
+      "needs_human_review": false
+    }
+  },
+  "pairwise_reversed": {
+    "pair": [
+      "young_novice",
+      "teen_misconception"
+    ],
+    "first": "young_novice",
+    "reversed": "teen_misconception",
+    "consistent": false
+  },
+  "system": {
+    "mean_latency_s": 133.77,
+    "mean_llm_calls": 26,
+    "regeneration_rate": 0.0,
+    "escalation_rate": 0.0,
+    "mean_council_disagreement": 0.339,
+    "fallback_calls": 0
+  },
+  "human_review_packet": [
+    {
+      "profile": "young_novice",
+      "learner": "age 10, reading grade 4; no prior evidence about this topic (treat as novice until prequestions say otherwise); interests: soccer, animals; confidence calibration: unknown; engagement 0.70; wants gentle challenge, ~10 min",
+      "question": "Is this adaptation appropriate for this learner, and is the core explanation the same as for the other profiles?",
+      "session_id": "s_f6325c405f"
+    },
+    {
+      "profile": "teen_misconception",
+      "learner": "age 15, reading grade 9; prior mastery of this topic 0.35 (3 observations); known misconceptions: Photosynthesis only happens in plants.; interests: video games; confidence calibration: unknown; engagement 0.70; wants balanced challenge, ~10 min",
+      "question": "Is this adaptation appropriate for this learner, and is the core explanation the same as for the other profiles?",
+      "session_id": "s_cbfe8466fa"
+    },
+    {
+      "profile": "adult_expert",
+      "learner": "age 35, reading grade 14; prior mastery of this topic 0.85 (3 observations); interests: engineering; confidence calibration: unknown; engagement 0.70; wants stretch challenge, ~20 min",
+      "question": "Is this adaptation appropriate for this learner, and is the core explanation the same as for the other profiles?",
+      "session_id": "s_720d13b2c6"
+    },
+    {
+      "profile": "accessibility",
+      "learner": "age 20, reading grade 7; no prior evidence about this topic (treat as novice until prequestions say otherwise); interests: music; confidence calibration: unknown; engagement 0.70; wants balanced challenge, ~5 min; accessibility needs: slower_speech, transcript, dyslexia_friendly",
+      "question": "Is this adaptation appropriate for this learner, and is the core explanation the same as for the other profiles?",
+      "session_id": "s_a67c5d418c"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PODSAGE</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">PODSAGE</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#/" data-nav="learn">Learn</a>
+    <a href="#/progress" data-nav="progress">My progress</a>
+    <a href="#/teach" data-nav="teach">Teach it</a>
+    <a href="#/lab" data-nav="lab">Lab</a>
+  </nav>
+  <label class="who"><span class="sr">Learner</span><select id="learner"></select></label>
+</header>
+<main id="app" tabindex="-1"></main>
+
+<aside id="panel" class="panel" hidden aria-label="How this episode was made"></aside>
+
+<dialog id="learnerDialog">
+  <form method="dialog" id="learnerForm">
+    <h2>New learner</h2>
+    <label>Name <input name="name" required autocomplete="off"></label>
+    <div class="cols">
+      <label>Age <input name="age" type="number" value="14" min="6" max="99"></label>
+      <label>School grade they read at <input name="reading_grade" type="number" value="8" min="1" max="18"></label>
+    </div>
+    <label>Interests, separated by commas <input name="interests" placeholder="football, cooking"></label>
+    <label>Challenge
+      <select name="desired_challenge"><option value="gentle">Keep it gentle</option><option value="balanced" selected>Balanced</option><option value="stretch">Stretch me</option></select></label>
+    <fieldset><legend>Helpful for me</legend>
+      <label class="tick"><input type="checkbox" name="acc" value="slower_speech"> Slower speech</label>
+      <label class="tick"><input type="checkbox" name="acc" value="transcript"> Show the transcript first</label>
+      <label class="tick"><input type="checkbox" name="acc" value="dyslexia_friendly"> Larger, more spaced text</label>
+    </fieldset>
+    <label class="tick"><input type="checkbox" name="store_behavior" checked> Use my replays and pauses to adapt lessons</label>
+    <div class="row end"><button class="quiet" value="cancel" formnovalidate>Cancel</button><button value="ok">Create learner</button></div>
+  </form>
+</dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

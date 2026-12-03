@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local settings
+.env
+.claude/
+.DS_Store
+
+# Learner data and generated files stay on this computer
+data/*
+!data/corpus/
+data/corpus/*
+!data/corpus/_HOW_TO_ADD_SOURCES.txt
