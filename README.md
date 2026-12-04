@@ -14,7 +14,7 @@ Numbers such as [47] refer to the paper's reference list. Letters such as [A] re
 
 ## Quick start
 
-You need a Mac with Apple silicon, [Ollama](https://ollama.com) (running) and Python 3.11 or newer. We developed and measured it on an M1 Max.
+Development and measurement was carried out on a Mac with Apple silicon, [Ollama](https://ollama.com) (running) and Python 3.11 or newer.
 
 ```bash
 git clone https://github.com/benseddikismail/PODSAGE-framework.git
