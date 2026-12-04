@@ -1,6 +1,6 @@
 # PODSAGE
 
-**An open-source implementation of the paper *PODSAGE: An Evidence-Grounded Multi-Agent Framework for Adaptive Learning Through Stories and Conversational Podcasts*** (Seddik, SAMYRAD 2026, [doi:10.1109/SAMYRAD69721.2026.11802027](https://doi.org/10.1109/SAMYRAD69721.2026.11802027)).
+**An open-source implementation of the paper *PODSAGE: An Evidence-Grounded Multi-Agent Framework for Adaptive Learning Through Stories and Conversational Podcasts*** (Ben seddik, SAMYRAD 2026, [doi:10.1109/SAMYRAD69721.2026.11802027](https://doi.org/10.1109/SAMYRAD69721.2026.11802027)).
 
 You ask a question. PODSAGE finds sources, plans a lesson for *you*, and produces a short story, a two-person podcast and a quick check of what you understood. It remembers what you know and brings ideas back before you forget them.
 
